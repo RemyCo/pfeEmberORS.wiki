@@ -52,7 +52,7 @@ Téléchargez les fichiers OpenStreetMap depuis [Geofabrik](http://download.geof
 
 ### Sous Windows : 
 
-*Attention :* Ceci n'a pas été testé.
+⚠️ Attention : Ceci n'a pas été testé.
 
 Téléchargez les fichiers OpenStreetMap depuis [Geofabrik](http://download.geofabrik.de/)
 
