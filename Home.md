@@ -1,0 +1,49 @@
+# Welcome to the pfeEmberORS wiki!
+
+## Installation Guide : 
+
+Pour notre projet, nous avons du réalisé un *POC, un Proof of Concept* permettant de faire connaître au client le bon fonctionnement d'une application de calcul d'itinéraire cyclable sur le territoire Angevin. Nous en avons fait deux, le premier utilisant donc OSRM. 
+
+Création d'un POC avec Ember.js en utilisant OSRM : [[Proof of Concept OSRM]]
+
+Cependant, nous nous sommes rendu compte (voir [[Comparaison moteurs de recherche d'itinéraires]]) qu'OSRM ne permet pas d'avoir des fonctionnalités poussés tels qu'un changement de profil, ou bien même de choisir l'itinéraire le plus court ou le plus sécurisé. Nous sommes donc passé sur un autre moteur d'itinéraire cyclable, *OpenRouteService* :
+
+Création d'un POC avec Ember.js en utilisant OpenRouteService : [[Proof Of Concept OpenRouteService]]
+
+*Comment déployer le projet sur mon ordinateur pour le tester ?*
+
+Pour cela, suivez le tutoriel suivant : [[Installation POC sur ordinateur]]. Cela va permettre d'installer le projet avec le Back-end OpenRouteService, et le Front-End Ember.js
+
+## Exploration of the different routing machines : 
+
+Tutoriel pour l'installation d'OSRM dans un conteneur Docker : [[Docker OSRM]]
+Tutoriel sur les requêtes OSRM : [[Requetes OSRM]]
+Exploration pour la création de nouveau profil : [[Exploration profil OSRM]]
+
+### Exploration Graphhopper :
+ 
+Tutoriel pour l'installation d'OSRM dans un conteneur Docker : [[Docker Graphhopper]]
+Exploration pour la création de nouveau profil : [[Exploration profil Graphhopper]]
+
+### Exploration Valhalla :
+ 
+Tutoriel pour l'installation d'OSRM dans un conteneur Docker : [[Docker Valhalla]]
+Exploration pour la création de nouveau profil : [[Exploration profil Valhalla]]
+
+### Exploration OpenRouteService :
+ 
+Tutoriel pour l'installation d'ORS dans un conteneur Docker : [[Docker OpenRouteService]]
+Exploration pour la création de nouveau profil : [[Exploration profil OpenRouteService]]
+
+## Deployment of the Application : 
+
+
+Déploiement d'Ember.js : [[Déploiement Ember]]
+
+## Authors : 
+
+- [Rémy Coquard](https://github.com/RemyCo)
+- [Maxence Bouet](https://github.com/Maxence-Bouet)
+- [Emilien Tetu](https://github.com/RemyCo)
+- [Adrien Izydorzik](https://github.com/RemyCo)
+- [Alex Manceau](https://github.com/RemyCo)
