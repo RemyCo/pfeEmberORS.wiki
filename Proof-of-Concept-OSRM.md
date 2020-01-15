@@ -12,11 +12,12 @@ L'objectif de ce *Proof Of Concept* est de réaliser un premier calculateur d'it
 Nous pouvons assurer que le projet fonctionne avec les versions suivantes :
 
 |Programme      |Version                                                             |
-  *npm*           | 6.11.3       
-  *ember-cli*          | 3.14.0                                                    
-  *node*          | 12.11.0                                                    
-  *docker*            | 19.03.5, build 633a0ea                                       
-  *git*            | 2.18.0                                       
+|----|-----|
+|  npm           | 6.11.3       |
+|  ember-cli          | 3.14.0         |                                           
+|  node          | 12.11.0              |                                      
+|  docker            | 19.03.5, build 633a0ea    |                                   
+|  git            | 2.18.0            |                           
 
 ## OpenStreetMap
 
