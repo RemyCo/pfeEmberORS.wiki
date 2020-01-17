@@ -16,6 +16,8 @@ Pour cela, suivez le tutoriel suivant : [[Installation POC sur ordinateur]]. Cel
 
 ## Exploration of the different routing machines : 
 
+### Exploration OSRM :
+
 Tutoriel pour l'installation d'OSRM dans un conteneur Docker : [[Docker OSRM]]
 Tutoriel sur les requêtes OSRM : [[Requetes OSRM]]
 Exploration pour la création de nouveau profil : [[Exploration profil OSRM]]
