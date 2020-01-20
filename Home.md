@@ -18,24 +18,24 @@ Pour cela, suivez le tutoriel suivant : [[Installation POC sur ordinateur]]. Cel
 
 ### Exploration OSRM :
 
-Tutoriel pour l'installation d'OSRM dans un conteneur Docker : [[Docker OSRM]]
-Tutoriel sur les requêtes OSRM : [[Requetes OSRM]]
-Exploration pour la création de nouveau profil : [[Exploration profil OSRM]]
+- Tutoriel pour l'installation d'OSRM dans un conteneur Docker : [[Docker OSRM]]
+- Tutoriel sur les requêtes OSRM : [[Requetes OSRM]]
+- Exploration pour la création de nouveau profil : [[Exploration profil OSRM]]
 
 ### Exploration Graphhopper :
  
-Tutoriel pour l'installation d'OSRM dans un conteneur Docker : [[Docker Graphhopper]]
-Exploration pour la création de nouveau profil : [[Exploration profil Graphhopper]]
+- Tutoriel pour l'installation d'OSRM dans un conteneur Docker : [[Docker Graphhopper]]
+- Exploration pour la création de nouveau profil : [[Exploration profil Graphhopper]]
 
 ### Exploration Valhalla :
  
-Tutoriel pour l'installation d'OSRM dans un conteneur Docker : [[Docker Valhalla]]
-Exploration pour la création de nouveau profil : [[Exploration profil Valhalla]]
+- Tutoriel pour l'installation d'OSRM dans un conteneur Docker : [[Docker Valhalla]]
+- Exploration pour la création de nouveau profil : [[Exploration profil Valhalla]]
 
 ### Exploration OpenRouteService :
  
-Tutoriel pour l'installation d'ORS dans un conteneur Docker : [[Docker OpenRouteService]]
-Exploration pour la création de nouveau profil : [[Exploration profil OpenRouteService]]
+- Tutoriel pour l'installation d'ORS dans un conteneur Docker : [[Docker OpenRouteService]]
+- Exploration pour la création de nouveau profil : [[Exploration profil OpenRouteService]]
 
 ## Deployment of the Application : 
 
