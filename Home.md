@@ -47,5 +47,5 @@ Déploiement d'Ember.js : [[Déploiement Ember]]
 - [Rémy Coquard](https://github.com/RemyCo)
 - [Maxence Bouet](https://github.com/Maxence-Bouet)
 - [Emilien Tetu](https://github.com/emilienTETU)
-- [Adrien Izydorzyk](https://github.com/RemyCo)
+- [Adrien Izydorzyk](https://github.com/AdrienIzy)
 - [Alex Manceau](https://github.com/AlexManceau)
