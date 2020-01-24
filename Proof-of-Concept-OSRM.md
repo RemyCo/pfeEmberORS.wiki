@@ -123,3 +123,5 @@ import layout from '../templates/current/div-overlayable';
 
 Nous avons réalisé un script permettant d'automatiser l'installation du projet, disponible en fin de page. Il vous suffit de décompresser le fichier EmberOSRMScript.zip et de lancer installEmberPFE.sh.
 
+Fichier Zip : [Script d'installation de l'application Web](https://drive.google.com/file/d/16rxx2FRRYKsmFu1yMAhr9Ouxh_slgRek/view?usp=sharing)
+
