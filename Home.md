@@ -28,6 +28,8 @@ Nous avons exploré comment modifier et créer un nouveau profil sur OSRM. Voici
 
 ### Exploration Graphhopper :
 
+![GraphHopper_Logo](https://www.graphhopper.com/wp-content/uploads/2017/01/graphhopper-logo.png)
+
 Nous avons exploré comment modifier et créer un nouveau profil sur Graphhopper. Voici donc nos travaux :
  
 - Tutoriel pour l'installation d'OSRM dans un conteneur Docker : [[Docker Graphhopper]]
@@ -35,12 +37,16 @@ Nous avons exploré comment modifier et créer un nouveau profil sur Graphhopper
 
 ### Exploration Valhalla :
 
+![Valhalla_Logo](http://valhalla.github.io/demos/routing/images/Valhalla.png)
+
 Nous avons exploré comment modifier et créer un nouveau profil sur Valhalla. Voici donc nos travaux :
  
 - Tutoriel pour l'installation d'OSRM dans un conteneur Docker : [[Docker Valhalla]]
 - Exploration pour la création de nouveau profil : [[Exploration profil Valhalla]]
 
 ### Exploration OpenRouteService :
+
+![OpenRouteService_Logo](https://openrouteservice.org/wp-content/themes/pursuit/assets/images/logo@2x.png)
 
 Nous avons exploré comment modifier et créer un nouveau profil sur OpenRouteService. Ces grâce a ces travaux, nous avons décidé de continuer sur OpenRouteService. Voici donc nos travaux :
  
