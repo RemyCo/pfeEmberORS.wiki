@@ -4,7 +4,7 @@ Nous allons présenter ici comment installer tout notre POC sur un ordinateur. N
 
 ⚠️ Attention : Nous n'avons développer le back-end Docker que sur Ubuntu et MacOS. Pour le Front-end, nos tutoriels ne fonctionnent aussi que sur MacOS et Linux. 
 
-h2. Versions des logiciels testées
+## Versions des logiciels testées
 
 Nous pouvons assurer que le projet fonctionne avec les versions suivantes :
 
