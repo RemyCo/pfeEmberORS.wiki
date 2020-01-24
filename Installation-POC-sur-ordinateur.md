@@ -79,3 +79,5 @@ Le serveur va se lancer et est disponible à l'adresse http://localhost:4200
 
 ## Liens des scripts :
 
+Script d'installation : [OpenRouteService](https://drive.google.com/file/d/1xobUhSmWuRrT4axvPKQhMuiw40o8yKHk/view?usp=sharing)
+Script d'installation : [Application Web](https://drive.google.com/file/d/1zFGpZcwALf8svw4vN9pVDMI5PGUK9zzQ/view?usp=sharing)
