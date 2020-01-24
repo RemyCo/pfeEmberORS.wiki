@@ -37,7 +37,7 @@ Nous avons exploré comment modifier et créer un nouveau profil sur Graphhopper
 
 ### Exploration Valhalla :
 
-![Valhalla_Logo](http://valhalla.github.io/demos/routing/images/Valhalla.png)
+![Valhalla_Logo](https://avatars1.githubusercontent.com/u/10232331?s=280&v=4)
 
 Nous avons exploré comment modifier et créer un nouveau profil sur Valhalla. Voici donc nos travaux :
  
