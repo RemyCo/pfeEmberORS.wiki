@@ -2,9 +2,13 @@
 
 ## Installation Guide : 
 
+### With use of OSRM :
+
 Pour notre projet, nous avons du réalisé un *POC, un Proof of Concept* permettant de faire connaître au client le bon fonctionnement d'une application de calcul d'itinéraire cyclable sur le territoire Angevin. Nous en avons fait deux, le premier utilisant donc OSRM. 
 
 - Création d'un POC avec Ember.js en utilisant OSRM : [[Proof of Concept OSRM]]
+
+### With use of OpenRouteService :
 
 Cependant, nous nous sommes rendu compte (voir [[Comparaison moteurs de recherche d'itinéraires]]) qu'OSRM ne permet pas d'avoir des fonctionnalités poussés tels qu'un changement de profil, ou bien même de choisir l'itinéraire le plus court ou le plus sécurisé. Nous sommes donc passé sur un autre moteur d'itinéraire cyclable, *OpenRouteService* :
 
