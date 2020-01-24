@@ -140,3 +140,5 @@ import layout from '../templates/current/div-overlay-layer';
 ## Script d'automatisation de l'installation du Proof-Of-Concept
 
 Nous avons réalisé un script permettant d'automatiser l'installation du projet, disponible en fin de page. Il vous suffit de décompresser le fichier EmberORSScript.zip et de lancer installEmberPFE.sh.
+
+Fichier Zip : [Script d'installation de l'application Web](https://drive.google.com/file/d/1zFGpZcwALf8svw4vN9pVDMI5PGUK9zzQ/view?usp=sharing)
